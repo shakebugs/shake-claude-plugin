@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shake": {
+      "type": "http",
+      "url": "https://mcp.shakebugs.com/mcp"
+    }
+  }
+}
