@@ -1,0 +1,11 @@
+{
+  "name": "shake",
+  "displayName": "Shake",
+  "version": "1.0.0",
+  "description": "Shake is a quality and release intelligence platform that tells development teams if their software is safe to ship. It combines bug reporting, crash reporting, and release health monitoring for mobile and web apps. This plugin connects Claude to your Shake workspace.",
+  "author": { "name": "Shake", "url": "https://www.shakebugs.com" },
+  "homepage": "https://www.shakebugs.com",
+  "privacyPolicyUrl": "https://www.shakebugs.com/privacy/",
+  "license": "MIT",
+  "keywords": ["shake", "bug reporting", "crash reporting", "release health", "mobile", "mcp"]
+}
