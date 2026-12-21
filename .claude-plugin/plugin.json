@@ -6,6 +6,7 @@
   "author": { "name": "Shake", "url": "https://www.shakebugs.com" },
   "homepage": "https://www.shakebugs.com",
   "privacyPolicyUrl": "https://www.shakebugs.com/privacy/",
+  "icon": "./shake.logo.png",
   "license": "MIT",
   "keywords": ["shake", "bug reporting", "crash reporting", "release health", "mobile", "mcp"]
 }
